@@ -1,4 +1,4 @@
-# Hi, I'm Brian 👋
+# Hi, I'm Brian 
 
 **Software Engineering student at Multimedia University of Kenya (MMU)** 🇰🇪
 I'm learning by building, and I share my projects here as I go.
